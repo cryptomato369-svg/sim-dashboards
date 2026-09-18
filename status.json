@@ -1,0 +1,24 @@
+{
+ "builtAt": "2026-12-13 04:55:00",
+ "builtMs": 1797108900127,
+ "rigs": [
+  {
+   "name": "Vegas 紙上帳",
+   "ok": true,
+   "bytes": 36154,
+   "err": ""
+  },
+  {
+   "name": "527幣 波動篩選",
+   "ok": true,
+   "bytes": 61736,
+   "err": ""
+  },
+  {
+   "name": "PPO 波動篩選",
+   "ok": false,
+   "bytes": 0,
+   "err": "逾時"
+  }
+ ]
+}
